@@ -1,0 +1,566 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		3AD3F3432E5605FC00EAA8FB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3AD3F3212E5605FA00EAA8FB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3AD3F3282E5605FA00EAA8FB;
+			remoteInfo = "lydia-technical-test";
+		};
+		3AD3F34D2E5605FC00EAA8FB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3AD3F3212E5605FA00EAA8FB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3AD3F3282E5605FA00EAA8FB;
+			remoteInfo = "lydia-technical-test";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3AD3F3292E5605FA00EAA8FB /* lydia-technical-test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "lydia-technical-test.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3AD3F3422E5605FC00EAA8FB /* lydia-technical-testTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "lydia-technical-testTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3AD3F34C2E5605FC00EAA8FB /* lydia-technical-testUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "lydia-technical-testUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3AD3F3542E5605FC00EAA8FB /* Exceptions for "lydia-technical-test" folder in "lydia-technical-test" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3AD3F3282E5605FA00EAA8FB /* lydia-technical-test */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3AD3F32B2E5605FA00EAA8FB /* lydia-technical-test */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3AD3F3542E5605FC00EAA8FB /* Exceptions for "lydia-technical-test" folder in "lydia-technical-test" target */,
+			);
+			path = "lydia-technical-test";
+			sourceTree = "<group>";
+		};
+		3AD3F3452E5605FC00EAA8FB /* lydia-technical-testTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "lydia-technical-testTests";
+			sourceTree = "<group>";
+		};
+		3AD3F34F2E5605FC00EAA8FB /* lydia-technical-testUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "lydia-technical-testUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3AD3F3262E5605FA00EAA8FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3AD3F33F2E5605FC00EAA8FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3AD3F3492E5605FC00EAA8FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3AD3F3202E5605FA00EAA8FB = {
+			isa = PBXGroup;
+			children = (
+				3AD3F32B2E5605FA00EAA8FB /* lydia-technical-test */,
+				3AD3F3452E5605FC00EAA8FB /* lydia-technical-testTests */,
+				3AD3F34F2E5605FC00EAA8FB /* lydia-technical-testUITests */,
+				3AD3F32A2E5605FA00EAA8FB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3AD3F32A2E5605FA00EAA8FB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3AD3F3292E5605FA00EAA8FB /* lydia-technical-test.app */,
+				3AD3F3422E5605FC00EAA8FB /* lydia-technical-testTests.xctest */,
+				3AD3F34C2E5605FC00EAA8FB /* lydia-technical-testUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3AD3F3282E5605FA00EAA8FB /* lydia-technical-test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3AD3F3552E5605FC00EAA8FB /* Build configuration list for PBXNativeTarget "lydia-technical-test" */;
+			buildPhases = (
+				3AD3F3252E5605FA00EAA8FB /* Sources */,
+				3AD3F3262E5605FA00EAA8FB /* Frameworks */,
+				3AD3F3272E5605FA00EAA8FB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3AD3F32B2E5605FA00EAA8FB /* lydia-technical-test */,
+			);
+			name = "lydia-technical-test";
+			packageProductDependencies = (
+			);
+			productName = "lydia-technical-test";
+			productReference = 3AD3F3292E5605FA00EAA8FB /* lydia-technical-test.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3AD3F3412E5605FC00EAA8FB /* lydia-technical-testTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3AD3F35A2E5605FC00EAA8FB /* Build configuration list for PBXNativeTarget "lydia-technical-testTests" */;
+			buildPhases = (
+				3AD3F33E2E5605FC00EAA8FB /* Sources */,
+				3AD3F33F2E5605FC00EAA8FB /* Frameworks */,
+				3AD3F3402E5605FC00EAA8FB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3AD3F3442E5605FC00EAA8FB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3AD3F3452E5605FC00EAA8FB /* lydia-technical-testTests */,
+			);
+			name = "lydia-technical-testTests";
+			packageProductDependencies = (
+			);
+			productName = "lydia-technical-testTests";
+			productReference = 3AD3F3422E5605FC00EAA8FB /* lydia-technical-testTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3AD3F34B2E5605FC00EAA8FB /* lydia-technical-testUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3AD3F35D2E5605FC00EAA8FB /* Build configuration list for PBXNativeTarget "lydia-technical-testUITests" */;
+			buildPhases = (
+				3AD3F3482E5605FC00EAA8FB /* Sources */,
+				3AD3F3492E5605FC00EAA8FB /* Frameworks */,
+				3AD3F34A2E5605FC00EAA8FB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3AD3F34E2E5605FC00EAA8FB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3AD3F34F2E5605FC00EAA8FB /* lydia-technical-testUITests */,
+			);
+			name = "lydia-technical-testUITests";
+			packageProductDependencies = (
+			);
+			productName = "lydia-technical-testUITests";
+			productReference = 3AD3F34C2E5605FC00EAA8FB /* lydia-technical-testUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3AD3F3212E5605FA00EAA8FB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					3AD3F3282E5605FA00EAA8FB = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					3AD3F3412E5605FC00EAA8FB = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3AD3F3282E5605FA00EAA8FB;
+					};
+					3AD3F34B2E5605FC00EAA8FB = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3AD3F3282E5605FA00EAA8FB;
+					};
+				};
+			};
+			buildConfigurationList = 3AD3F3242E5605FA00EAA8FB /* Build configuration list for PBXProject "lydia-technical-test" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3AD3F3202E5605FA00EAA8FB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3AD3F32A2E5605FA00EAA8FB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3AD3F3282E5605FA00EAA8FB /* lydia-technical-test */,
+				3AD3F3412E5605FC00EAA8FB /* lydia-technical-testTests */,
+				3AD3F34B2E5605FC00EAA8FB /* lydia-technical-testUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3AD3F3272E5605FA00EAA8FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3AD3F3402E5605FC00EAA8FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3AD3F34A2E5605FC00EAA8FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3AD3F3252E5605FA00EAA8FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3AD3F33E2E5605FC00EAA8FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3AD3F3482E5605FC00EAA8FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3AD3F3442E5605FC00EAA8FB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3AD3F3282E5605FA00EAA8FB /* lydia-technical-test */;
+			targetProxy = 3AD3F3432E5605FC00EAA8FB /* PBXContainerItemProxy */;
+		};
+		3AD3F34E2E5605FC00EAA8FB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3AD3F3282E5605FA00EAA8FB /* lydia-technical-test */;
+			targetProxy = 3AD3F34D2E5605FC00EAA8FB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3AD3F3562E5605FC00EAA8FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "lydia-technical-test/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tb.lydia-technical-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3AD3F3572E5605FC00EAA8FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "lydia-technical-test/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tb.lydia-technical-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3AD3F3582E5605FC00EAA8FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3AD3F3592E5605FC00EAA8FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3AD3F35B2E5605FC00EAA8FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tb.lydia-technical-testTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/lydia-technical-test.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/lydia-technical-test";
+			};
+			name = Debug;
+		};
+		3AD3F35C2E5605FC00EAA8FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tb.lydia-technical-testTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/lydia-technical-test.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/lydia-technical-test";
+			};
+			name = Release;
+		};
+		3AD3F35E2E5605FC00EAA8FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tb.lydia-technical-testUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "lydia-technical-test";
+			};
+			name = Debug;
+		};
+		3AD3F35F2E5605FC00EAA8FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tb.lydia-technical-testUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "lydia-technical-test";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3AD3F3242E5605FA00EAA8FB /* Build configuration list for PBXProject "lydia-technical-test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3AD3F3582E5605FC00EAA8FB /* Debug */,
+				3AD3F3592E5605FC00EAA8FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3AD3F3552E5605FC00EAA8FB /* Build configuration list for PBXNativeTarget "lydia-technical-test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3AD3F3562E5605FC00EAA8FB /* Debug */,
+				3AD3F3572E5605FC00EAA8FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3AD3F35A2E5605FC00EAA8FB /* Build configuration list for PBXNativeTarget "lydia-technical-testTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3AD3F35B2E5605FC00EAA8FB /* Debug */,
+				3AD3F35C2E5605FC00EAA8FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3AD3F35D2E5605FC00EAA8FB /* Build configuration list for PBXNativeTarget "lydia-technical-testUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3AD3F35E2E5605FC00EAA8FB /* Debug */,
+				3AD3F35F2E5605FC00EAA8FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3AD3F3212E5605FA00EAA8FB /* Project object */;
+}

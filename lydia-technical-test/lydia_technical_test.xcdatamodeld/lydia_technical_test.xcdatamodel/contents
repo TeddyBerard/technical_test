@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23788.4" systemVersion="24E248" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="FriendEntity" representedClassName="FriendEntity" syncable="YES" codeGenerationType="class">
+        <attribute name="addedAt" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="cell" optional="YES" attributeType="String"/>
+        <attribute name="dobAge" attributeType="Integer 32" usesScalarValueType="YES"/>
+        <attribute name="dobDate" optional="YES" attributeType="String"/>
+        <attribute name="email" optional="YES" attributeType="String"/>
+        <attribute name="firstName" optional="YES" attributeType="String"/>
+        <attribute name="gender" optional="YES" attributeType="String"/>
+        <attribute name="idName" optional="YES" attributeType="String"/>
+        <attribute name="idValue" optional="YES" attributeType="String"/>
+        <attribute name="lastName" optional="YES" attributeType="String"/>
+        <attribute name="locationCity" optional="YES" attributeType="String"/>
+        <attribute name="locationCoordinatesLatitude" optional="YES" attributeType="String"/>
+        <attribute name="locationCoordinatesLongitude" optional="YES" attributeType="String"/>
+        <attribute name="locationCountry" optional="YES" attributeType="String"/>
+        <attribute name="locationPostcode" optional="YES" attributeType="String"/>
+        <attribute name="locationState" optional="YES" attributeType="String"/>
+        <attribute name="locationStreetName" optional="YES" attributeType="String"/>
+        <attribute name="locationStreetNumber" attributeType="Integer 32" usesScalarValueType="YES"/>
+        <attribute name="locationTimezoneDescription" optional="YES" attributeType="String"/>
+        <attribute name="locationTimezoneOffset" optional="YES" attributeType="String"/>
+        <attribute name="loginMd5" optional="YES" attributeType="String"/>
+        <attribute name="loginPassword" optional="YES" attributeType="String"/>
+        <attribute name="loginSalt" optional="YES" attributeType="String"/>
+        <attribute name="loginSha1" optional="YES" attributeType="String"/>
+        <attribute name="loginSha256" optional="YES" attributeType="String"/>
+        <attribute name="loginUsername" optional="YES" attributeType="String"/>
+        <attribute name="nat" optional="YES" attributeType="String"/>
+        <attribute name="phone" optional="YES" attributeType="String"/>
+        <attribute name="pictureLarge" optional="YES" attributeType="String"/>
+        <attribute name="pictureMedium" optional="YES" attributeType="String"/>
+        <attribute name="pictureSmall" optional="YES" attributeType="String"/>
+        <attribute name="registeredAge" attributeType="Integer 32" usesScalarValueType="YES"/>
+        <attribute name="registeredDate" optional="YES" attributeType="String"/>
+        <attribute name="titleName" optional="YES" attributeType="String"/>
+        <attribute name="uuid" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="UserEntity" representedClassName="UserEntity" syncable="YES" codeGenerationType="class">
+        <attribute name="cell" optional="YES" attributeType="String"/>
+        <attribute name="createdAt" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="dobAge" attributeType="Integer 32" usesScalarValueType="YES"/>
+        <attribute name="dobDate" optional="YES" attributeType="String"/>
+        <attribute name="email" optional="YES" attributeType="String"/>
+        <attribute name="gender" optional="YES" attributeType="String"/>
+        <attribute name="idName" optional="YES" attributeType="String"/>
+        <attribute name="idValue" optional="YES" attributeType="String"/>
+        <attribute name="locationCity" optional="YES" attributeType="String"/>
+        <attribute name="locationCountry" optional="YES" attributeType="String"/>
+        <attribute name="locationLatitude" optional="YES" attributeType="String"/>
+        <attribute name="locationLongitude" optional="YES" attributeType="String"/>
+        <attribute name="locationPostcode" optional="YES" attributeType="String"/>
+        <attribute name="locationState" optional="YES" attributeType="String"/>
+        <attribute name="locationStreetName" optional="YES" attributeType="String"/>
+        <attribute name="locationStreetNumber" attributeType="Integer 32" usesScalarValueType="YES"/>
+        <attribute name="nameFirst" optional="YES" attributeType="String"/>
+        <attribute name="nameLast" optional="YES" attributeType="String"/>
+        <attribute name="nameTitle" optional="YES" attributeType="String"/>
+        <attribute name="nat" optional="YES" attributeType="String"/>
+        <attribute name="phone" optional="YES" attributeType="String"/>
+        <attribute name="pictureUrl" optional="YES" attributeType="URI"/>
+        <attribute name="registeredAge" attributeType="Integer 32" usesScalarValueType="YES"/>
+        <attribute name="registeredDate" optional="YES" attributeType="String"/>
+        <attribute name="uuid" optional="YES" attributeType="String"/>
+    </entity>
+</model>
